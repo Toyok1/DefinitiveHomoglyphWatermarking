@@ -1,0 +1,425 @@
+[
+    [
+        "NFC normalization",
+        0,
+        100,
+        {
+            "baseline": {
+                "attempts": 20,
+                "changed": 20,
+                "slot_changes": 20,
+                "extracted": 20,
+                "verified": 0,
+                "errors": 0
+            },
+            "U+F971 input": {
+                "attempts": 20,
+                "changed": 20,
+                "slot_changes": 20,
+                "extracted": 20,
+                "verified": 0,
+                "errors": 0
+            },
+            "U+2000 input": {
+                "attempts": 20,
+                "changed": 20,
+                "slot_changes": 20,
+                "extracted": 20,
+                "verified": 0,
+                "errors": 0
+            },
+            "repeated ASCII spaces": {
+                "attempts": 20,
+                "changed": 20,
+                "slot_changes": 20,
+                "extracted": 20,
+                "verified": 0,
+                "errors": 0
+            },
+            "LF line ending": {
+                "attempts": 20,
+                "changed": 20,
+                "slot_changes": 20,
+                "extracted": 20,
+                "verified": 0,
+                "errors": 0
+            }
+        }
+    ],
+    [
+        "NFKC normalization",
+        0,
+        100,
+        {
+            "baseline": {
+                "attempts": 20,
+                "changed": 20,
+                "slot_changes": 0,
+                "extracted": 20,
+                "verified": 0,
+                "errors": 0
+            },
+            "U+F971 input": {
+                "attempts": 20,
+                "changed": 20,
+                "slot_changes": 0,
+                "extracted": 20,
+                "verified": 0,
+                "errors": 0
+            },
+            "U+2000 input": {
+                "attempts": 20,
+                "changed": 20,
+                "slot_changes": 0,
+                "extracted": 20,
+                "verified": 0,
+                "errors": 0
+            },
+            "repeated ASCII spaces": {
+                "attempts": 20,
+                "changed": 20,
+                "slot_changes": 0,
+                "extracted": 20,
+                "verified": 0,
+                "errors": 0
+            },
+            "LF line ending": {
+                "attempts": 20,
+                "changed": 20,
+                "slot_changes": 0,
+                "extracted": 20,
+                "verified": 0,
+                "errors": 0
+            }
+        }
+    ],
+    [
+        "UTF-8 file save/reopen",
+        100,
+        100,
+        {
+            "baseline": {
+                "attempts": 20,
+                "changed": 0,
+                "slot_changes": 0,
+                "extracted": 20,
+                "verified": 20,
+                "errors": 0
+            },
+            "U+F971 input": {
+                "attempts": 20,
+                "changed": 0,
+                "slot_changes": 0,
+                "extracted": 20,
+                "verified": 20,
+                "errors": 0
+            },
+            "U+2000 input": {
+                "attempts": 20,
+                "changed": 0,
+                "slot_changes": 0,
+                "extracted": 20,
+                "verified": 20,
+                "errors": 0
+            },
+            "repeated ASCII spaces": {
+                "attempts": 20,
+                "changed": 0,
+                "slot_changes": 0,
+                "extracted": 20,
+                "verified": 20,
+                "errors": 0
+            },
+            "LF line ending": {
+                "attempts": 20,
+                "changed": 0,
+                "slot_changes": 0,
+                "extracted": 20,
+                "verified": 20,
+                "errors": 0
+            }
+        }
+    ],
+    [
+        "JSON serialize/parse",
+        100,
+        100,
+        {
+            "baseline": {
+                "attempts": 20,
+                "changed": 0,
+                "slot_changes": 0,
+                "extracted": 20,
+                "verified": 20,
+                "errors": 0
+            },
+            "U+F971 input": {
+                "attempts": 20,
+                "changed": 0,
+                "slot_changes": 0,
+                "extracted": 20,
+                "verified": 20,
+                "errors": 0
+            },
+            "U+2000 input": {
+                "attempts": 20,
+                "changed": 0,
+                "slot_changes": 0,
+                "extracted": 20,
+                "verified": 20,
+                "errors": 0
+            },
+            "repeated ASCII spaces": {
+                "attempts": 20,
+                "changed": 0,
+                "slot_changes": 0,
+                "extracted": 20,
+                "verified": 20,
+                "errors": 0
+            },
+            "LF line ending": {
+                "attempts": 20,
+                "changed": 0,
+                "slot_changes": 0,
+                "extracted": 20,
+                "verified": 20,
+                "errors": 0
+            }
+        }
+    ],
+    [
+        "HTML entity encode/decode",
+        100,
+        100,
+        {
+            "baseline": {
+                "attempts": 20,
+                "changed": 0,
+                "slot_changes": 0,
+                "extracted": 20,
+                "verified": 20,
+                "errors": 0
+            },
+            "U+F971 input": {
+                "attempts": 20,
+                "changed": 0,
+                "slot_changes": 0,
+                "extracted": 20,
+                "verified": 20,
+                "errors": 0
+            },
+            "U+2000 input": {
+                "attempts": 20,
+                "changed": 0,
+                "slot_changes": 0,
+                "extracted": 20,
+                "verified": 20,
+                "errors": 0
+            },
+            "repeated ASCII spaces": {
+                "attempts": 20,
+                "changed": 0,
+                "slot_changes": 0,
+                "extracted": 20,
+                "verified": 20,
+                "errors": 0
+            },
+            "LF line ending": {
+                "attempts": 20,
+                "changed": 0,
+                "slot_changes": 0,
+                "extracted": 20,
+                "verified": 20,
+                "errors": 0
+            }
+        }
+    ],
+    [
+        "SQLite TEXT insert/select",
+        100,
+        100,
+        {
+            "baseline": {
+                "attempts": 20,
+                "changed": 0,
+                "slot_changes": 0,
+                "extracted": 20,
+                "verified": 20,
+                "errors": 0
+            },
+            "U+F971 input": {
+                "attempts": 20,
+                "changed": 0,
+                "slot_changes": 0,
+                "extracted": 20,
+                "verified": 20,
+                "errors": 0
+            },
+            "U+2000 input": {
+                "attempts": 20,
+                "changed": 0,
+                "slot_changes": 0,
+                "extracted": 20,
+                "verified": 20,
+                "errors": 0
+            },
+            "repeated ASCII spaces": {
+                "attempts": 20,
+                "changed": 0,
+                "slot_changes": 0,
+                "extracted": 20,
+                "verified": 20,
+                "errors": 0
+            },
+            "LF line ending": {
+                "attempts": 20,
+                "changed": 0,
+                "slot_changes": 0,
+                "extracted": 20,
+                "verified": 20,
+                "errors": 0
+            }
+        }
+    ],
+    [
+        "Browser-like rendered whitespace projection",
+        80,
+        100,
+        {
+            "baseline": {
+                "attempts": 20,
+                "changed": 0,
+                "slot_changes": 0,
+                "extracted": 20,
+                "verified": 20,
+                "errors": 0
+            },
+            "U+F971 input": {
+                "attempts": 20,
+                "changed": 0,
+                "slot_changes": 0,
+                "extracted": 20,
+                "verified": 20,
+                "errors": 0
+            },
+            "U+2000 input": {
+                "attempts": 20,
+                "changed": 0,
+                "slot_changes": 0,
+                "extracted": 20,
+                "verified": 20,
+                "errors": 0
+            },
+            "repeated ASCII spaces": {
+                "attempts": 20,
+                "changed": 0,
+                "slot_changes": 0,
+                "extracted": 20,
+                "verified": 20,
+                "errors": 0
+            },
+            "LF line ending": {
+                "attempts": 20,
+                "changed": 20,
+                "slot_changes": 20,
+                "extracted": 20,
+                "verified": 0,
+                "errors": 0
+            }
+        }
+    ],
+    [
+        "CMS-style whitespace-to-ASCII conversion",
+        0,
+        100,
+        {
+            "baseline": {
+                "attempts": 20,
+                "changed": 20,
+                "slot_changes": 0,
+                "extracted": 20,
+                "verified": 0,
+                "errors": 0
+            },
+            "U+F971 input": {
+                "attempts": 20,
+                "changed": 20,
+                "slot_changes": 0,
+                "extracted": 20,
+                "verified": 0,
+                "errors": 0
+            },
+            "U+2000 input": {
+                "attempts": 20,
+                "changed": 20,
+                "slot_changes": 0,
+                "extracted": 20,
+                "verified": 0,
+                "errors": 0
+            },
+            "repeated ASCII spaces": {
+                "attempts": 20,
+                "changed": 20,
+                "slot_changes": 0,
+                "extracted": 20,
+                "verified": 0,
+                "errors": 0
+            },
+            "LF line ending": {
+                "attempts": 20,
+                "changed": 20,
+                "slot_changes": 20,
+                "extracted": 20,
+                "verified": 0,
+                "errors": 0
+            }
+        }
+    ],
+    [
+        "LF-to-CRLF line-ending conversion",
+        80,
+        100,
+        {
+            "baseline": {
+                "attempts": 20,
+                "changed": 0,
+                "slot_changes": 0,
+                "extracted": 20,
+                "verified": 20,
+                "errors": 0
+            },
+            "U+F971 input": {
+                "attempts": 20,
+                "changed": 0,
+                "slot_changes": 0,
+                "extracted": 20,
+                "verified": 20,
+                "errors": 0
+            },
+            "U+2000 input": {
+                "attempts": 20,
+                "changed": 0,
+                "slot_changes": 0,
+                "extracted": 20,
+                "verified": 20,
+                "errors": 0
+            },
+            "repeated ASCII spaces": {
+                "attempts": 20,
+                "changed": 0,
+                "slot_changes": 0,
+                "extracted": 20,
+                "verified": 20,
+                "errors": 0
+            },
+            "LF line ending": {
+                "attempts": 20,
+                "changed": 20,
+                "slot_changes": 0,
+                "extracted": 20,
+                "verified": 0,
+                "errors": 0
+            }
+        }
+    ]
+]
