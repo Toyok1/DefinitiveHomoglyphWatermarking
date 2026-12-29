@@ -218,3 +218,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+#result folder
+results/*
+#test_files folder
+test_files/*
